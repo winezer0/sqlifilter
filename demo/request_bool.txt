@@ -1,0 +1,4 @@
+GET /filtered_boolean_based?id=1%20AND%20LENGTH('$KEYWORD$')>0-- HTTP/1.1
+Host: 127.0.0.1:5000
+User-Agent: Mozilla/5.0
+Accept: */*

@@ -1,0 +1,118 @@
+keyword,remark
+select,query key
+union,union query
+insert,insert data
+update,update data
+delete,delete data
+drop,drop table
+alter,alter table
+create,create table
+exec,execute command
+or,logical operator
+and,logical operator
+not,logical operator
+where,where clause
+from,from clause
+order by,order by clause
+group by,group by clause
+having,having clause
+join,join clause
+left join,left join
+right join,right join
+inner join,inner join
+rownum,rownum pseudo column
+rowid,rowid pseudo column
+level,level pseudo column
+connect by,connect by clause
+start with,start with clause
+prior,prior operator
+with,with clause
+distinct,distinct keyword
+like,like operator
+in,in operator
+between,between operator
+exists,exists operator
+case,case statement
+when,when clause
+then,then clause
+else,else clause
+end,end clause
+decode,decode function
+nvl,nvl function
+nvl2,nvl2 function
+coalesce,coalesce function
+nullif,nullif function
+greatest,greatest function
+least,least function
+lpad,lpad function
+rpad,rpad function
+trim,trim function
+ltrim,ltrim function
+rtrim,rtrim function
+substr,substr function
+instr,instr function
+length,length function
+concat,concat function
+chr,chr function
+ascii,ascii function
+upper,upper function
+lower,lower function
+initcap,initcap function
+replace,replace function
+translate,translate function
+soundex,soundex function
+to_char,to char function
+to_date,to date function
+to_number,to number function
+to_timestamp,to timestamp function
+to_clob,to clob function
+to_blob,to blob function
+add_months,add months function
+months_between,months between function
+last_day,last day function
+next_day,next day function
+round,round function
+trunc,trunc function
+mod,mod function
+power,power function
+sqrt,sqrt function
+log,log function
+ln,ln function
+exp,exp function
+sin,sin function
+cos,cos function
+tan,tan function
+count,count function
+sum,sum function
+avg,avg function
+max,max function
+min,min function
+stddev,stddev function
+variance,variance function
+rank,rank function
+dense_rank,dense rank function
+row_number,row number function
+lag,lag function
+lead,lead function
+first_value,first value function
+last_value,last value function
+user,user function
+sysdate,sysdate function
+systimestamp,systimestamp function
+current_date,current date function
+current_timestamp,current timestamp function
+dbms_lock.sleep,sleep function
+utl_http,utl http package
+utl_file,utl file package
+utl_tcp,utl tcp package
+dbms_sql,dbms sql package
+dbms_xmlquery,dbms xmlquery package
+v$version,version view
+v$database,database view
+v$instance,instance view
+v$session,session view
+all_tables,all tables view
+all_users,all users view
+dba_users,dba users view
+user_tables,user tables view
+user_tab_columns,user tab columns view

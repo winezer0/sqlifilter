@@ -1,0 +1,105 @@
+keyword,remark
+select,query key
+union,union query
+insert,insert data
+update,update data
+delete,delete data
+drop,drop table
+alter,alter table
+create,create table
+exec,execute command
+or,logical operator
+and,logical operator
+not,logical operator
+where,where clause
+from,from clause
+order by,order by clause
+group by,group by clause
+having,having clause
+join,join clause
+left join,left join
+right join,right join
+inner join,inner join
+top,top clause
+offset,offset clause
+fetch,fetch clause
+with,with clause
+distinct,distinct keyword
+like,like operator
+in,in operator
+between,between operator
+exists,exists operator
+case,case statement
+when,when clause
+then,then clause
+else,else clause
+end,end clause
+if,if function
+waitfor delay,waitfor delay
+waitfor time,waitfor time
+xp_cmdshell,xp cmdshell
+xp_regread,xp regread
+xp_regwrite,xp regwrite
+xp_dirtree,xp dirtree
+xp_fileexist,xp fileexist
+sp_configure,sp configure
+sp_oacreate,sp oacreate
+sp_oamethod,sp oamethod
+sp_executesql,sp executesql
+openrowset,openrowset
+opendatasource,opendatasource
+bulk insert,bulk insert
+bcp,bcp command
+information_schema,information schema
+sysdatabases,sys databases
+sysobjects,sys objects
+syscolumns,sys columns
+sysusers,sys users
+master,master database
+msdb,msdb database
+tempdb,tempdb database
+model,model database
+@@version,version variable
+@@servername,servername variable
+@@language,language variable
+@@spid,spid variable
+db_name,db name function
+host_name,host name function
+suser_sname,suser sname function
+user_name,user name function
+object_name,object name function
+columnproperty,columnproperty function
+len,len function
+charindex,charindex function
+patindex,patindex function
+replace,replace function
+stuff,stuff function
+replicate,replicate function
+reverse,reverse function
+substring,substring function
+left,left function
+right,right function
+ascii,ascii function
+char,char function
+nchar,nchar function
+unicode,unicode function
+str,str function
+ltrim,ltrim function
+rtrim,rtrim function
+lower,lower function
+upper,upper function
+cast,cast function
+convert,convert function
+dateadd,dateadd function
+datediff,datediff function
+datename,datename function
+datepart,datepart function
+getdate,getdate function
+isnull,isnull function
+nullif,nullif function
+coalesce,coalesce function
+count,count function
+sum,sum function
+avg,avg function
+max,max function
+min,min function

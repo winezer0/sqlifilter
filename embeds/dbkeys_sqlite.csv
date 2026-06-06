@@ -1,0 +1,79 @@
+keyword,remark
+select,query key
+union,union query
+insert,insert data
+update,update data
+delete,delete data
+drop,drop table
+alter,alter table
+create,create table
+exec,execute command
+or,logical operator
+and,logical operator
+not,logical operator
+where,where clause
+from,from clause
+order by,order by clause
+group by,group by clause
+having,having clause
+join,join clause
+left join,left join
+inner join,inner join
+limit,limit clause
+offset,offset clause
+distinct,distinct keyword
+like,like operator
+in,in operator
+between,between operator
+exists,exists operator
+case,case statement
+when,when clause
+then,then clause
+else,else clause
+end,end clause
+if,if function
+sqlite_version(),get sqlite version
+sqlite_compileoption_used(),check compile option
+sqlite_source_id(),get source id
+sqlite_libversion(),get library version
+changes(),get number of changed rows
+last_insert_rowid(),get last inserted rowid
+total_changes(),get total changes
+random(),random function
+abs,abs function
+upper,upper function
+lower,lower function
+length,length function
+substr,substr function
+instr,instr function
+replace,replace function
+trim,trim function
+ltrim,ltrim function
+rtrim,rtrim function
+hex,hex function
+quote,quote function
+zeroblob,zeroblob function
+date,date function
+time,time function
+datetime,datetime function
+julianday,julianday function
+strftime,strftime function
+count,count function
+sum,sum function
+avg,avg function
+max,max function
+min,min function
+glob,glob operator
+match,match operator
+regexp,regexp operator
+pragma,pragma command
+attach,attach database
+detach,detach database
+vacuum,vacuum command
+reindex,reindex command
+analyze,analyze command
+begin,begin transaction
+commit,commit transaction
+rollback,rollback transaction
+savepoint,savepoint command
+release,release savepoint

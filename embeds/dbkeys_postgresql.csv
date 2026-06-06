@@ -1,0 +1,162 @@
+keyword,remark
+select,query key
+union,union query
+insert,insert data
+update,update data
+delete,delete data
+drop,drop table
+alter,alter table
+create,create table
+exec,execute command
+or,logical operator
+and,logical operator
+not,logical operator
+where,where clause
+from,from clause
+order by,order by clause
+group by,group by clause
+having,having clause
+join,join clause
+left join,left join
+right join,right join
+inner join,inner join
+full join,full join
+cross join,cross join
+natural join,natural join
+limit,limit clause
+offset,offset clause
+fetch,fetch clause
+with,with clause
+distinct,distinct keyword
+like,like operator
+ilike,ilike operator
+in,in operator
+between,between operator
+exists,exists operator
+case,case statement
+when,when clause
+then,then clause
+else,else clause
+end,end clause
+if,if function
+pg_sleep,pg sleep function
+pg_read_file,pg read file function
+pg_ls_dir,pg ls dir function
+copy,copy command
+from program,from program
+from stdin,from stdin
+to stdout,to stdout
+information_schema,information schema
+pg_catalog,pg catalog
+pg_tables,pg tables view
+pg_user,pg user view
+pg_database,pg database view
+pg_class,pg class view
+pg_attribute,pg attribute view
+pg_authid,pg authid view
+pg_roles,pg roles view
+current_database,current database function
+current_user,current user function
+session_user,session user function
+user,user function
+version,version function
+now,now function
+current_timestamp,current timestamp function
+current_date,current date function
+current_time,current time function
+localtimestamp,local timestamp function
+localtime,local time function
+clock_timestamp,clock timestamp function
+statement_timestamp,statement timestamp function
+transaction_timestamp,transaction timestamp function
+timeofday,timeofday function
+age,age function
+date_part,date part function
+date_trunc,date trunc function
+extract,extract function
+make_date,make date function
+make_time,make time function
+make_timestamp,make timestamp function
+make_interval,make interval function
+justify_days,justify days function
+justify_hours,justify hours function
+justify_interval,justify interval function
+to_char,to char function
+to_date,to date function
+to_timestamp,to timestamp function
+to_number,to number function
+to_hex,to hex function
+encode,encode function
+decode,decode function
+md5,md5 function
+sha256,sha256 function
+sha512,sha512 function
+pgcrypto,pgcrypto extension
+hmac,hmac function
+crypt,crypt function
+gen_salt,gen salt function
+encrypt,encrypt function
+decrypt,decrypt function
+length,length function
+octet_length,octet length function
+bit_length,bit length function
+char_length,char length function
+character_length,character length function
+position,position function
+strpos,strpos function
+substring,substring function
+substr,substr function
+replace,replace function
+overlay,overlay function
+trim,trim function
+ltrim,ltrim function
+rtrim,rtrim function
+btrim,btrim function
+lpad,lpad function
+rpad,rpad function
+repeat,repeat function
+reverse,reverse function
+concat,concat function
+concat_ws,concat ws function
+chr,chr function
+ascii,ascii function
+upper,upper function
+lower,lower function
+initcap,initcap function
+left,left function
+right,right function
+translate,translate function
+count,count function
+sum,sum function
+avg,avg function
+max,max function
+min,min function
+stddev,stddev function
+stddev_pop,stddev pop function
+stddev_samp,stddev samp function
+variance,variance function
+var_pop,var pop function
+var_samp,var samp function
+corr,corr function
+covar_pop,covar pop function
+covar_samp,covar samp function
+regr_avgx,regr avgx function
+regr_avgy,regr avgy function
+regr_count,regr count function
+regr_intercept,regr intercept function
+regr_r2,regr r2 function
+regr_slope,regr slope function
+regr_sxx,regr sxx function
+regr_sxy,regr sxy function
+regr_syy,regr syy function
+rank,rank function
+dense_rank,dense rank function
+row_number,row number function
+percent_rank,percent rank function
+cume_dist,cume dist function
+ntile,ntile function
+first_value,first value function
+last_value,last value function
+lag,lag function
+lead,lead function
+nth_value,nth value function

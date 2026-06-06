@@ -1,0 +1,70 @@
+keyword,remark
+select,query key
+union,union query
+insert,insert data
+update,update data
+delete,delete data
+drop,drop table
+alter,alter table
+create,create table
+exec,execute command
+or,logical operator
+and,logical operator
+not,logical operator
+where,where clause
+from,from clause
+order by,order by clause
+group by,group by clause
+having,having clause
+join,join clause
+left join,left join
+right join,right join
+inner join,inner join
+limit,limit clause
+offset,offset clause
+distinct,distinct keyword
+like,like operator
+in,in operator
+between,between operator
+exists,exists operator
+case,case statement
+when,when clause
+then,then clause
+else,else clause
+end,end clause
+if,if function
+sleep,sleep function
+benchmark,benchmark function
+extractvalue,extractvalue function
+updatexml,updatexml function
+load_file,load file function
+into outfile,into outfile
+information_schema,information schema
+mysql.user,mysql user table
+version(),version function
+database(),database function
+user(),user function
+concat,concat function
+concat_ws,concat ws function
+substring,substring function
+substr,substr function
+mid,mid function
+left,left function
+right,right function
+ascii,ascii function
+char,char function
+hex,hex function
+unhex,unhex function
+md5,md5 function
+sha,sha function
+rand,rand function
+floor,floor function
+ceiling,ceiling function
+round,round function
+count,count function
+sum,sum function
+avg,avg function
+max,max function
+min,min function
+length,length function
+strcmp,strcmp function
